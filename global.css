@@ -12,6 +12,14 @@
 /* Day 3 YOUR CODE: the light theme.
    JavaScript adds the class "light" to <body>.
    Make a .light rule here that gives the SAME 6 variables light-mode colors. */
+.light {
+  --bg: #9b88f9;
+  --card: #7057ff;
+  --accent: #971e59;
+  --accent-2: #1a566a;
+  --highlight: #ffd23f;
+  --text: #121212;
+}
 
 
 * {
